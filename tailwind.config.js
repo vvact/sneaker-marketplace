@@ -7,7 +7,23 @@ export default {
     "./src/pages/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        brand: {
+          DEFAULT: "#FF4C29",   // main orange (brand color)
+          light: "#FFA27B",     // lighter shade for hover states
+          dark: "#C33A1F",      // darker tone for buttons
+        },
+        neutral: {
+          light: "#f5f5f5",     // light gray backgrounds
+          medium: "#e5e7eb",    // borders or muted elements
+          dark: "#1a1a1a",      // text and dark backgrounds
+        },
+      },
+      fontFamily: {
+        poppins: ["Poppins", "sans-serif"],
+      },
+    },
   },
   plugins: [],
 }
