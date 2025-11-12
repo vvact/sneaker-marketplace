@@ -5,6 +5,7 @@ export default function Home() {
     <div className="bg-neutral-light text-neutral-dark">
       {/* Hero Section */}
       <Hero />
+  
     </div>
   );
 }
